@@ -21,8 +21,8 @@ Windows 11 x64 向けの Rust 製トレイ常駐アプリです。起動時に C
 コマンドラインからもログオン時の自動起動を変更できます。
 
 ```powershell
-..\CapsNoThankYou.exe --install-startup
-..\CapsNoThankYou.exe --uninstall-startup
+.\CapsNoThankYou.exe --install-startup
+.\CapsNoThankYou.exe --uninstall-startup
 ```
 
 アプリは現在サインイン中のユーザーのデスクトップで動作します。Windows サービスではありません。常駐には通知領域アイコンとキーボードメッセージループを使います。表示言語とキー割り当ては Windows のユーザー別設定に保存されます。
@@ -41,6 +41,7 @@ cargo build --release
 
 - 割り当てが「無効化」のときは、CapsLock の物理入力と他アプリからの入力を遮断します。別のキーを選んだときは、CapsLock を押すとそのキーを入力します。
 - 起動時のオフ補正や割り当てキーの送信は、Windows の入力保護により、より高い権限で動作する前面アプリには拒否されることがあります。両アプリを同じ権限で動かしてください。
+
 ## ライセンス
 
 このプロジェクトのコード、ドキュメント、アイコン素材はCC0 1.0 Universalの下で提供します。詳細は [LICENSE](LICENSE) を参照してください。
@@ -56,4 +57,3 @@ This work is AI slop. The creator and all related parties accept no responsibili
 Also, since this EXE file is not digitally signed, Windows may display a warning about the publisher after you download it.
 
 また、このexeは署名されていないため、ダウンロード後にWindowsが発行元の警告を表示する場合があります。
-
