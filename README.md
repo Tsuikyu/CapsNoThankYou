@@ -157,15 +157,19 @@ cargo build --release
 
 ## Notices / 注意書き / 안내
 
-### AI-generated content / AI生成に関する表示
+### AI-generated content / AI生成に関する表示 / AI 생성 콘텐츠 안내
 
 This work is AI slop. The creator and all related parties accept no responsibility for any use.
 
+이 작업물은 AI 슬롭입니다. 제작자와 모든 관련자는 이 작품의 어떠한 사용에 대해서도 책임을 지지 않습니다.
+
 本作品はAIスロップです。ご利用に際して製作者および関係者は一切の責任を負いません。
 
-### Unsigned executable / 未署名の実行ファイル
+### Unsigned executable / 未署名の実行ファイル / 서명되지 않은 실행 파일
 
 Also, since this EXE file is not digitally signed, Windows may display a warning about the publisher after you download it.
+
+이 EXE 파일은 디지털 서명이 되어 있지 않으므로 다운로드 후 Windows에서 게시자 경고가 표시될 수 있습니다.
 
 また、このexeは署名されていないため、ダウンロード後にWindowsが発行元の警告を表示する場合があります。
 
